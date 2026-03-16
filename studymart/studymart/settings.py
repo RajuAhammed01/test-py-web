@@ -39,6 +39,9 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'Machine_Learning',
     'Blogs',
+    'Data_Analysis',
+    'Deep_Learning',
+    'About_Us',
 ]
 
 MIDDLEWARE = [
